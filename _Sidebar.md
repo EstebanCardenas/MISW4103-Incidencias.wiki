@@ -1,2 +1,2 @@
 [Home](home)
-[Formato incidencias](Formato Incidencias)
+[Formato incidencias](FormatoIncidencias)
