@@ -19,9 +19,9 @@ Descripción del comportamiento actual para el escenario de pruebas ejecutado.
 
 # Contexto (Ambiente de ejecución)
 
-**App Version:** 1.0.0
-**OS:** Ubuntu 20.04
-**Browser:** Chrome 131
+- **App Version:** 1.0.0
+- **OS:** Ubuntu 20.04
+- **Browser:** Chrome 131
 
 # Información Adicional
 
