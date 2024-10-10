@@ -1,2 +1,2 @@
-[Home](home)
-<a href='Formato Incidencias'>Formato Incidencias</a>
+[Home](home) <br/>
+<a href='Formato Incidencias'>Formato Incidencias</a> <br/>
