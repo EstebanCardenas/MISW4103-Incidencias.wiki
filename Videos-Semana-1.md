@@ -14,7 +14,7 @@
 - <a href='Video P14'>P14 / configuración / Aplicar tema oscuro en el sitio</a>
 - <a href='Video P15'>P15 / configuración / Aplicar tema claro en el sitio</a>
 - <a href='Video P16'>P16 / onboarding / Deshabilitar onboarding page al completar tutorial</a>
-- <a href='Video P17'>P17 / </a>
-- <a href='Video P18'>P18 / </a>
-- <a href='Video P19'>P19 / </a>
-- <a href='Video P20'>P20 / </a>
+- <a href='Video P17'>P17 / members / Ver listado de miembros que pertenecen al sitio </a>
+- <a href='Video P18'>P18 / members / Filtrar listado de miembros</a>
+- <a href='Video P19'>P19 / members / Asociar nuevo miembro</a>
+- <a href='Video P20'>P20 / members / Eliminar miembro</a>
