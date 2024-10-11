@@ -13,7 +13,7 @@
 - <a href='Video P13'>Video P13 / onboarding / Compartir sitio en Linkedin</a>
 - <a href='Video P14'>Video P14 / configuracion / Aplicar tema claro en el sitio</a>
 - <a href='Video P15'>Video P15 / configuracion / Aplicar tema oscuro en el sitio</a>
-- <a href='Video P16'>Video P16 / </a>
+- <a href='Video P16'>Video P16 / onboarding / Deshabilidar onboarding page al completar tutorial</a>
 - <a href='Video P17'>Video P17 / </a>
 - <a href='Video P18'>Video P18 / </a>
 - <a href='Video P19'>Video P19 / </a>
