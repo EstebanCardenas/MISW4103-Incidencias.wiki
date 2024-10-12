@@ -18,3 +18,4 @@
 - <a href='Video P18'>P18 / members / Filtrar listado de miembros</a>
 - <a href='Video P19'>P19 / members / Asociar nuevo miembro</a>
 - <a href='Video P20'>P20 / members / Eliminar miembro</a>
+- <a href='Video P21'>P21 / Crear página</a>
