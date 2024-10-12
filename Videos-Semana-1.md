@@ -19,3 +19,5 @@
 - <a href='Video P19'>P19 / members / Asociar nuevo miembro</a>
 - <a href='Video P20'>P20 / members / Eliminar miembro</a>
 - <a href='Video P21'>P21 / Crear página</a>
+- <a href='Video P22'>P22 / Crear página con imagen</a>
+- <a href='Video P23'>P23 / Crear página con producto</a>
