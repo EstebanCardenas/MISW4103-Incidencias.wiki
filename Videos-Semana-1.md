@@ -5,8 +5,8 @@
 - <a href='Video P5'>P5 / Creación de una publicación</a>
 - <a href='Video P6'>P6 / Crear publicación con imagen</a>
 - <a href='Video P7'>P7 / Crear publicación con producto</a>
-- <a href='Video P8'>P8 / ACTUALIZAMEEE NICOOO</a>
-- <a href='Video P9'>P9 / ACTUALIZAMEEE NICOOO</a>
+- <a href='Video P8'>P8 / Listado con una sola página</a>
+- <a href='Video P9'>P9 / Listado sin páginas creadas</a>
 - <a href='Video P10'>P10 / onboarding / Ingresar a módulo de personalización de diseño</a>
 - <a href='Video P11'>P11 / onboarding / Exploración del editor de publicaciones</a>
 - <a href='Video P12'>P12 / onboarding / Construir audiencia del sitio</a>
